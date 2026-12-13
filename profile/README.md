@@ -12,7 +12,7 @@ Everything here is released under open licences and maintained in public.</p>
 
 <table>
   <tr>
-    <td align="center"><a href="https://github.com/mkroemer"><img src="https://github.com/mkroemer.png?size=128" width="64" height="64" alt="mkroemer"></a><br><sub><a href="https://github.com/mkroemer">mkroemer</a>, <a href="https://github.com/markus-kroemer">markus-kroemer</a></sub></td>
+    <td align="center"><a href="https://github.com/mkroemer"><img src="https://github.com/mkroemer.png?size=128" width="64" height="64" alt="mkroemer"></a><br><sub><a href="https://github.com/mkroemer">mkroemer</a>,<br><a href="https://github.com/markus-kroemer">markus-kroemer</a></sub></td>
     <td align="center"><a href="https://github.com/junior"><img src="https://github.com/junior.png?size=128" width="64" height="64" alt="junior"><br><sub>junior</sub></a></td>
     <td align="center"><a href="https://github.com/barble"><img src="https://github.com/barble.png?size=128" width="64" height="64" alt="barble"><br><sub>barble</sub></a></td>
     <td align="center"><a href="https://github.com/luongtrieuvy202"><img src="https://github.com/luongtrieuvy202.png?size=128" width="64" height="64" alt="luongtrieuvy202"><br><sub>luongtrieuvy202</sub></a></td>
