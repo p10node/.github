@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="173" height="24" viewBox="0 0 173 24" role="img" aria-label="tree-of-science: live">
+<svg xmlns="http://www.w3.org/2000/svg" width="153" height="20" viewBox="0 0 153 20" role="img" aria-label="tree-of-science: live">
 <title>tree-of-science: live</title>
 <style>
 .k{fill:#0d1711}.kt{fill:#fff}.v{fill:#1a7f37}
 @media (prefers-color-scheme:dark){.k{fill:#eef2ef}.kt{fill:#0c0e0d}.v{fill:#238636}}
-text{font-family:Hack,Menlo,"DejaVu Sans Mono",Consolas,ui-monospace,monospace;font-size:12px}
+text{font-family:Hack,Menlo,"DejaVu Sans Mono",Consolas,ui-monospace,monospace;font-size:11px}
 </style>
-<clipPath id="r"><rect width="173" height="24" rx="4"/></clipPath>
-<g clip-path="url(#r)"><rect class="k" width="126" height="24"/><rect class="v" x="126" width="47" height="24"/></g>
-<text class="kt" x="9" y="16" textLength="108.4" lengthAdjust="spacingAndGlyphs">tree-of-science</text>
-<text x="135" y="16" fill="#fff" font-weight="700" textLength="28.9" lengthAdjust="spacingAndGlyphs">live</text>
+<clipPath id="r"><rect width="153" height="20" rx="3"/></clipPath>
+<g clip-path="url(#r)"><rect class="k" width="113" height="20"/><rect class="v" x="113" width="40" height="20"/></g>
+<text class="kt" x="7" y="14" textLength="99.3" lengthAdjust="spacingAndGlyphs">tree-of-science</text>
+<text x="120" y="14" fill="#fff" font-weight="700" textLength="26.5" lengthAdjust="spacingAndGlyphs">live</text>
 </svg>

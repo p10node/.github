@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="123" height="24" viewBox="0 0 123 24" role="img" aria-label="qcpa: research">
+<svg xmlns="http://www.w3.org/2000/svg" width="107" height="20" viewBox="0 0 107 20" role="img" aria-label="qcpa: research">
 <title>qcpa: research</title>
 <style>
 .k{fill:#0d1711}.kt{fill:#fff}.v{fill:#8250df}
 @media (prefers-color-scheme:dark){.k{fill:#eef2ef}.kt{fill:#0c0e0d}.v{fill:#8957e5}}
-text{font-family:Hack,Menlo,"DejaVu Sans Mono",Consolas,ui-monospace,monospace;font-size:12px}
+text{font-family:Hack,Menlo,"DejaVu Sans Mono",Consolas,ui-monospace,monospace;font-size:11px}
 </style>
-<clipPath id="r"><rect width="123" height="24" rx="4"/></clipPath>
-<g clip-path="url(#r)"><rect class="k" width="47" height="24"/><rect class="v" x="47" width="76" height="24"/></g>
-<text class="kt" x="9" y="16" textLength="28.9" lengthAdjust="spacingAndGlyphs">qcpa</text>
-<text x="56" y="16" fill="#fff" font-weight="700" textLength="57.8" lengthAdjust="spacingAndGlyphs">research</text>
+<clipPath id="r"><rect width="107" height="20" rx="3"/></clipPath>
+<g clip-path="url(#r)"><rect class="k" width="40" height="20"/><rect class="v" x="40" width="67" height="20"/></g>
+<text class="kt" x="7" y="14" textLength="26.5" lengthAdjust="spacingAndGlyphs">qcpa</text>
+<text x="47" y="14" fill="#fff" font-weight="700" textLength="53.0" lengthAdjust="spacingAndGlyphs">research</text>
 </svg>

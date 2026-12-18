@@ -45,16 +45,17 @@ const TONES: Readonly<Record<string, readonly [string, string]>> = {
  */
 function badge(name: string, status: string): string {
   const [light, dark] = TONES[status] ?? TONES.live;
-  const h = 24;
-  const size = 12;
-  const pad = 9;
+  // The height and type of an ordinary README badge (shields.io): 20 px tall, 11 px letters.
+  const h = 20;
+  const size = 11;
+  const pad = 7;
   const advance = size * 0.602;
   const keyText = name.length * advance;
   const valText = status.length * advance;
   const key = Math.round(keyText + pad * 2);
   const val = Math.round(valText + pad * 2);
   const w = key + val;
-  const y = 16;
+  const y = 14;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${name}: ${status}">
 <title>${name}: ${status}</title>
 <style>
@@ -62,7 +63,7 @@ function badge(name: string, status: string): string {
 @media (prefers-color-scheme:dark){.k{fill:#eef2ef}.kt{fill:#0c0e0d}.v{fill:${dark}}}
 text{font-family:Hack,Menlo,"DejaVu Sans Mono",Consolas,ui-monospace,monospace;font-size:${size}px}
 </style>
-<clipPath id="r"><rect width="${w}" height="${h}" rx="4"/></clipPath>
+<clipPath id="r"><rect width="${w}" height="${h}" rx="3"/></clipPath>
 <g clip-path="url(#r)"><rect class="k" width="${key}" height="${h}"/><rect class="v" x="${key}" width="${val}" height="${h}"/></g>
 <text class="kt" x="${pad}" y="${y}" textLength="${keyText.toFixed(1)}" lengthAdjust="spacingAndGlyphs">${name}</text>
 <text x="${key + pad}" y="${y}" fill="#fff" font-weight="700" textLength="${valText.toFixed(1)}" lengthAdjust="spacingAndGlyphs">${status}</text>

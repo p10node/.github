@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="109" height="24" viewBox="0 0 109 24" role="img" aria-label="aot-llm: new">
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="20" viewBox="0 0 94 20" role="img" aria-label="aot-llm: new">
 <title>aot-llm: new</title>
 <style>
 .k{fill:#0d1711}.kt{fill:#fff}.v{fill:#0969da}
 @media (prefers-color-scheme:dark){.k{fill:#eef2ef}.kt{fill:#0c0e0d}.v{fill:#1f6feb}}
-text{font-family:Hack,Menlo,"DejaVu Sans Mono",Consolas,ui-monospace,monospace;font-size:12px}
+text{font-family:Hack,Menlo,"DejaVu Sans Mono",Consolas,ui-monospace,monospace;font-size:11px}
 </style>
-<clipPath id="r"><rect width="109" height="24" rx="4"/></clipPath>
-<g clip-path="url(#r)"><rect class="k" width="69" height="24"/><rect class="v" x="69" width="40" height="24"/></g>
-<text class="kt" x="9" y="16" textLength="50.6" lengthAdjust="spacingAndGlyphs">aot-llm</text>
-<text x="78" y="16" fill="#fff" font-weight="700" textLength="21.7" lengthAdjust="spacingAndGlyphs">new</text>
+<clipPath id="r"><rect width="94" height="20" rx="3"/></clipPath>
+<g clip-path="url(#r)"><rect class="k" width="60" height="20"/><rect class="v" x="60" width="34" height="20"/></g>
+<text class="kt" x="7" y="14" textLength="46.4" lengthAdjust="spacingAndGlyphs">aot-llm</text>
+<text x="67" y="14" fill="#fff" font-weight="700" textLength="19.9" lengthAdjust="spacingAndGlyphs">new</text>
 </svg>
