@@ -7,6 +7,8 @@ Everything here is released under open licences and maintained in public.</p>
 |-------------------------------|--------------------------|
 | Governing Board               | [clamshell2000]          |
 | Technical Oversight Committee | [pierreneter] (Lptenoss) |
+| Technical Oversight Committee | [levien2569] (7s62)      |
+
 
 ## Contributors
 
