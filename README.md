@@ -10,6 +10,9 @@ How [p10node OSS](https://p10node.org) presents itself on GitHub: the organizati
 | [FUNDING.yml](FUNDING.yml) | The Sponsor button, on every repository that has no file of its own |
 | [images/](images/) | Logos, social pictures, the profile banner and the project badges |
 | [scripts/draw.ts](scripts/draw.ts) | Draws the banner and the badges from p10node.org's own sources |
+| [scripts/contributors.ts](scripts/contributors.ts) | Writes the profile's Contributors table from GitHub's own record |
+| [.github/workflows/contributors.yml](.github/workflows/contributors.yml) | Runs that script every day and commits the table when it changes |
+| [.github/dependabot.yml](.github/dependabot.yml) | Proposes newer versions of the actions that workflow pins, once a month |
 
 ## Logos and pictures
 
@@ -42,3 +45,16 @@ bun scripts/draw.ts ../p10node-org
 ```
 
 It needs [Bun](https://bun.sh), that checkout with `bun install` run in it, and Google Chrome for the banner. Run it again when a project's status changes in the site's `src/data/curated.ts`, or when the home page changes its words or its door. A newly featured project also needs its cell in the table of [profile/README.md](profile/README.md).
+
+## Updating the contributors
+
+The Contributors table on the profile is written from GitHub, not by hand: every author of a commit on the default branch of a public repository of the organization, most commits first. The lead, bots and GitHub's web committer are left out.
+
+A [workflow](.github/workflows/contributors.yml) does it every day at 04:23 UTC, and again whenever the script or the workflow changes on `main`. When the table changes it commits it to `main`, and the commit message names who was added or dropped. To run it at once, use **Run workflow** on its page in the Actions tab. By hand:
+
+```sh
+bun scripts/contributors.ts           # rewrite the table in profile/README.md
+bun scripts/contributors.ts --check   # exit 1 if the table is out of date
+```
+
+It takes a token from `GITHUB_TOKEN` or `GH_TOKEN`, else from `gh auth token`. Someone with two accounts, or with commits under an email no account claims, is one person under one login: add the account or the email to `SAME_PERSON` in the script. An email no account claims and the script does not know stops it, so nobody is dropped or credited without a decision: a failed run of the workflow usually means that, and its log names the email. GitHub caches the counts, so a new commit can take a few hours to show. Co-authored-by trailers are not counted.

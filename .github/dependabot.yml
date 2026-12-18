@@ -1,0 +1,10 @@
+# Dependabot proposes newer GitHub Actions once a month. The workflows pin each action to a commit, so without it
+# they would stay on versions GitHub later stops running.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    commit-message:
+      prefix: "chore(ci)"
