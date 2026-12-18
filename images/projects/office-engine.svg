@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="159" height="24" viewBox="0 0 159 24" role="img" aria-label="office-engine: live">
+<title>office-engine: live</title>
+<style>
+.k{fill:#0d1711}.kt{fill:#fff}.v{fill:#1a7f37}
+@media (prefers-color-scheme:dark){.k{fill:#eef2ef}.kt{fill:#0c0e0d}.v{fill:#238636}}
+text{font-family:Hack,Menlo,"DejaVu Sans Mono",Consolas,ui-monospace,monospace;font-size:12px}
+</style>
+<clipPath id="r"><rect width="159" height="24" rx="4"/></clipPath>
+<g clip-path="url(#r)"><rect class="k" width="112" height="24"/><rect class="v" x="112" width="47" height="24"/></g>
+<text class="kt" x="9" y="16" textLength="93.9" lengthAdjust="spacingAndGlyphs">office-engine</text>
+<text x="121" y="16" fill="#fff" font-weight="700" textLength="28.9" lengthAdjust="spacingAndGlyphs">live</text>
+</svg>
