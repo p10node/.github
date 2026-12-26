@@ -9,7 +9,9 @@
  * The token comes from GITHUB_TOKEN or GH_TOKEN, else from `gh auth token`; without one GitHub allows 60 requests
  * an hour, about one per repository.
  *
- * Left out: the lead, bots, and web-flow (GitHub's committer for merges and edits made in the browser).
+ * Left out: the lead, bots, and web-flow (GitHub's committer for merges and edits made in the browser). A bot is also
+ * left out when GitHub lists its commits under no account, only under the bot's noreply address: the workflow that
+ * runs this script commits the table that way.
  * One person: a contributor with a second account, or with commits under an email no account claims, is folded into
  * one login in SAME_PERSON. An email no account claims and SAME_PERSON does not name stops the script, so nobody is
  * dropped or credited without a decision.
@@ -33,6 +35,12 @@ const SAME_PERSON: Readonly<Record<string, string>> = {
   '414082+barble@user.noreply.gitee.com': 'barble',
   'persephone@dosilva.net': 'p3rsephone',
 };
+
+/**
+ * The noreply address of a GitHub App's bot account, such as 41898569+github-actions[bot]@users.noreply.github.com.
+ * A person's login cannot contain `[bot]`, so no person's commits are dropped by this.
+ */
+const BOT_EMAIL = /^(\d+\+)?[a-z0-9-]+\[bot\]@users\.noreply\.github\.com$/i;
 
 type Contributor =
   | { type: 'User' | 'Bot' | 'Organization'; login: string; contributions: number }
@@ -85,6 +93,7 @@ for (const repo of repos) {
   for (const c of await all<Contributor>(`/repos/${ORG}/${repo}/contributors?anon=1&per_page=100`)) {
     let account: string;
     if (c.type === 'Anonymous') {
+      if (BOT_EMAIL.test(c.email)) continue;
       const login = SAME_PERSON[c.email.toLowerCase()];
       if (!login) {
         unclaimed.push(`  ${repo}: ${c.name} <${c.email}>, ${c.contributions} commit(s)`);
