@@ -2,8 +2,9 @@
 # scripts/contributors.ts every day and when that script or this file changes, and commits the table to main when it
 # changed. The commit message names who was added or dropped.
 #
-# A failed run is meant to be read: most often a commit under an email no GitHub account claims. The log names the
-# email; add it to SAME_PERSON in scripts/contributors.ts and push, and this workflow runs again.
+# A failed run is meant to be read: most often a commit under an email no GitHub account claims. The page of the run
+# names the email, whose pull requests hold its commits, and the line to add to SAME_PERSON in scripts/contributors.ts
+# when that is one person (the address of a tool goes in TOOLS instead); add it and push, and this workflow runs again.
 name: contributors
 
 on:
